@@ -1,12 +1,13 @@
 # Dependencies
-/node_modules
+node_modules/
 
 # Production
-/build
+build/
 
 # Generated files
-.docusaurus
+.docusaurus/
 .cache-loader
+CHANGELOG.md
 
 # Misc
 .DS_Store
@@ -18,6 +19,3 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
-# Jetbrains filed
-/.idea

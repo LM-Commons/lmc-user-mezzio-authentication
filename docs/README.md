@@ -32,7 +32,7 @@ Copy the GitHub action workflows from the `/docs/github-actions` folder to the
 
 - `continuous-integration-docs.yml` performs a test build on push and pull
 requests to the `/docs` folder.
-- `deploy-to-gh-pages.yml` will run on manual dispatch to build and deploy to
+- `build-github-pages.yml` will run on manual dispatch to build and deploy to
 the `gh_pages` branch.
 
 ## Configuration
