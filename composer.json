@@ -9,7 +9,7 @@
     }
   ],
   "require": {
-    "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+    "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
     "laminas/laminas-authentication": "^2.13",
     "laminas/laminas-eventmanager": "^3.14",
     "laminas/laminas-session": "^2.12",
@@ -21,7 +21,7 @@
   "require-dev": {
     "laminas/laminas-coding-standard": "^3.1",
     "phpunit/phpunit": "^12.5.22",
-    "psalm/plugin-phpunit": "^0.19.5",
+    "psalm/plugin-phpunit": "^0.22.0",
     "vimeo/psalm": "^6.16"
   },
   "autoload": {

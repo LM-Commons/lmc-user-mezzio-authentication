@@ -27,6 +27,9 @@ final class OptionsFactory
             throw new InvalidConfigException("Cannot find a configuration for 'lmc_user'");
         }
 
-        return new Options($config['lmc_user']);
+        /** @var iterable<string, mixed> $options */
+        $options = $config['lmc_user'];
+
+        return new Options($options);
     }
 }
