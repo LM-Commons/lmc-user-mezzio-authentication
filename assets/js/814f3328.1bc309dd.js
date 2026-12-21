@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([["833"],{5513(e){e.exports=JSON.parse('{"title":"Recent posts","items":[{"title":"Sample blog post","permalink":"/lmc-user-mezzio-authentication/blog/sample-post","unlisted":false,"date":"2025-11-26T00:00:00.000Z"}]}')}}]);
